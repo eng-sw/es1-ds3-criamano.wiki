@@ -19,7 +19,7 @@ Data|Versão|Descrição|Autor
 
 ## Performance  
 <sub> _Defina aqui questões de performance como o tempo de resposta, vazão de informação, capacidade e tempos para iniciação e finalização do sistema._ </sub>  
-* RNF006. O sistema deverá ficar disponível das 09:00 às 19:00 UTC-3.  
+* RNF006. O sistema deverá operar no software Windows 10 Home Single Language e no Windows 7 Professional.  
 * RNF007. O sistema deverá responder a cliques em menos de 10 segundos.
 
 ## Suportabilidade
