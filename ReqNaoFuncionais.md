@@ -9,14 +9,15 @@ Data|Versão|Descrição|Autor
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
 * RNF001. O sistema deverá ser implementado na linguagem pt-br.
 * RNF002. O sistema seguirá o template Agency que se encontra no link: https://startbootstrap.com/template-overviews/agency/ .
+
 ## Confiabilidade
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
 * RNF003. O sistema deverá ficar disponível das 09:00 às 19:00 UTC-3. 
-* RNF004. Descrição do requisito 4.
+* RNF004. O sistema deverá realizar backups diários às 18:50 e ter acesso a estes em caso de perda ou corrupção de dados.
 
 ## Performance  
 <sub> _Defina aqui questões de performance como o tempo de resposta, vazão de informação, capacidade e tempos para iniciação e finalização do sistema._ </sub>  
-* RNF00X. Descrição do requisito X.
+* RNF005. RNF005. O sistema deverá responder a cliques em menos de 10 segundos.
 
 ## Suportabilidade
 <sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
