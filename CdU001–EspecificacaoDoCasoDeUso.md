@@ -8,12 +8,22 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
+**Resumo**: Solicitação de cadastro do usuário.  
+**Tipo**: Concreto / Abstrato  
+**Atores**:  
+ - *Primário*: Usuário   
+  
+## Fluxo Principal de Eventos:
+P1. Usuario preenche o formulário de cadastro e requisita o cadastro.  
+P2. O sistema faz a validação dos dados. 
+P3. Se os dados forem validos o sistema realiza o cadastro do usuário.   
+
 **Resumo**: resumo do caso de uso.  
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
  - *Primário*: Definir o ator primário  
  - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
-
+  
 ## Fluxo Principal de Eventos:
 P1. O ator solicita alguma coisa.  
 P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
