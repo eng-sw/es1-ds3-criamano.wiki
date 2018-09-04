@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
 **Resumo**: Solicitação de cadastro do usuário.  
-**Tipo**: Concreto / Abstrato  
+**Tipo**: Concreto 
 **Atores**:  
  - *Primário*: Usuário   
   
@@ -20,24 +20,24 @@ P2. O sistema faz a validação dos dados. <br>
 P3. Se os dados forem validos o sistema realiza o cadastro do usuário.   
 
 
-**Resumo**: Solicitação de cadastro do usuário.  
-**Tipo**: Concreto / Abstrato  
+**Resumo**: Renovar Livro  
+**Tipo**: Concreto 
 **Atores**:  
  - *Primário*: Usuário  
   
 ## Fluxo Principal de Eventos:
-P1. O ator solicita alguma coisa.  
-P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
-P3. O ator escolhe a opção de consulta. ([A1](#a1))   
-P4. ...
+P1. O usuário seleciona o livro solicita a renovação.    
+P2. O sistema verifica se o usuário está inadimplente.  
+P3. Se o usuário não estiver inadimplente o sistema verifica se o número máximo de renovações foi atingido.  
+P4. Se o número máximo não foi atingido o sistema prorroga a data de locação por mais sete dias.  
 
 ## Fluxos Alternativos:  
 
 <a name="a1"/>    
 
-### A1 Título do Fluxo  
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.  
+### Usuário inadimplente 
+A1.1. Se no P2 de renovar livro o usuário estiver inadimplente o sistema notifica o que não foi possível fazer a renovação. 
+A1.2. O sistema notifica o valor da multa  
 A1.3. Passo do fluxo alternativo.  
 
 <a name="a2"/>
