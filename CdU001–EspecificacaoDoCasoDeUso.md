@@ -15,16 +15,15 @@ Data|Versão|Descrição|Autor
   
 ## Fluxo Principal de Eventos:
 
-
 P1. Usuario preenche o formulário de cadastro e requisita o cadastro.  
 P2. O sistema faz a validação dos dados. <br>
 P3. Se os dados forem validos o sistema realiza o cadastro do usuário.   
 
-**Resumo**: resumo do caso de uso.  
+
+**Resumo**: Solicitação de cadastro do usuário.  
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
- - *Primário*: Definir o ator primário  
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Primário*: Usuário  
   
 ## Fluxo Principal de Eventos:
 P1. O ator solicita alguma coisa.  
