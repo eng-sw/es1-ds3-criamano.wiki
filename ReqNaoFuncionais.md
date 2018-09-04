@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
 * RNF001. O sistema deverá ser implementado na linguagem pt-br.
 * RNF002. O sistema seguirá o template Agency que se encontra no link: https://startbootstrap.com/template-overviews/agency/ .
-* RNF003. O sistema deverá vir acompanhado de documentação de auxílio para os usuários.
+* RNF003. O sistema deverá vir acompanhado de documentação.
 
 
 ## Confiabilidade
