@@ -14,9 +14,9 @@ Data|Versão|Descrição|Autor
  - *Primário*: Relogio  
   
 ## Fluxo Principal de Eventos:
-P1: O relógio acessa o Sistema de Emails;
-P2: O relógio envia o email para os respectivos usuários;
-P3: O caso de uso se encerra;
+P1: O relógio acessa o Sistema de Emails;  
+P2: O relógio envia o email para os respectivos usuários;  
+P3: O caso de uso se encerra;  
 
 ## Fluxos Alternativos:  
 
