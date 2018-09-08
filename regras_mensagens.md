@@ -9,9 +9,14 @@ Data|Versão|Descrição|Autor
 <sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
 
 ### RNG001  
-A descrição da regra pode ser feita em linguagem natural e obedecendo tipicamente uma tabela de decisão ou um padrão como: se lista_de_condições, então lista_de_ações. 
+Ao reservar um item é gerada uma data prevista (dd/mm/yyyy) de devolução que será a data máxima para entrega do item, ao ser excedida é aplicada multa.
+
 ### RNG002  
-A descrição da regra ... 
+Itens em atraso são itens do acervo que foram reservados e não foram entregues na data prevista de devolução.
+
+### RNG003
+A multa é aplicada em um item. Ela é calculada com base nos dias de atraso de cada um dos itens. A cada dia que se passou do dia previsto para entrega a multa é incrementada em R$ 1,00. 
+
 
 ***
 
