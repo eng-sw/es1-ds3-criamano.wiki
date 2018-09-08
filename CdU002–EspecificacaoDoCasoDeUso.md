@@ -8,24 +8,28 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
-**Resumo**: Renovar Livro  
+**Resumo**: Aplicar multa 
 **Tipo**: Concreto 
 **Atores**:  
- - *Primário*: Usuário  
+ - *Primário*: Relogio
   
 ## Fluxo Principal de Eventos:
-P1. O usuário seleciona o livro solicita a renovação.    
-P2. O sistema verifica se o usuário está inadimplente.  
-P3. Se o usuário não estiver inadimplente o sistema verifica se o número máximo de renovações foi atingido.  
-P4. Se o número máximo não foi atingido o sistema prorroga a data de locação por mais sete dias.  
+P1: O relógio realiza uma busca dos itens reservados;
+P2: O sistema retorna a relação dos itens com as datas de entrega;
+P3: O relógio verifica os prazos de entrega dos itens dos usuários (RNG001);
+P4: O relógio gera uma lista dos itens em atraso (RNG002);
+P5: O relógio relaciona os atrasos com seus respectivos usuários.
+P6: O relógio calcula o valor da multa (RNG003);
+P7: O relógio envia para cada usuário seus títulos em atraso e o valor da multa (Inclui UC002 - <Enviar email de aviso>).
+P8: O caso de uso se encerra.
 
 ## Fluxos Alternativos:  
 
 <a name="a1"/>    
 
-### Usuário inadimplente 
-A1.1. Se no P2 de renovar livro o usuário estiver inadimplente o sistema notifica o que não foi possível fazer a renovação. 
-A1.2. O sistema notifica o valor da multa  
+### Titulo do fluxo
+A1.1. Passo do fluxo alternativo.  
+A1.2. Passo do fluxo alternativo.   
 A1.3. Passo do fluxo alternativo.  
 
 <a name="a2"/>
