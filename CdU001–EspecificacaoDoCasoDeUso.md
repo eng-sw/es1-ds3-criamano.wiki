@@ -8,18 +8,6 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
-**Resumo**: Solicitação de cadastro do usuário.  
-**Tipo**: Concreto 
-**Atores**:  
- - *Primário*: Usuário   
-  
-## Fluxo Principal de Eventos:
-
-P1. Usuario preenche o formulário de cadastro e requisita o cadastro.  
-P2. O sistema faz a validação dos dados. <br>
-P3. Se os dados forem validos o sistema realiza o cadastro do usuário.   
-
-
 **Resumo**: Renovar Livro  
 **Tipo**: Concreto 
 **Atores**:  
