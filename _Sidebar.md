@@ -8,7 +8,7 @@
 
 ### Especificação de Casos de Uso  
  - [CdU001 - Aplicar multa](./CdU001–AplicarMulta)
- - [CdU002 - Especificação Do Caso De Uso](./CdU001–EspecificacaoDoCasoDeUso)
+ - [CdU002 - Enviar Email de Aviso](./CdU002–EnviarEmailDeAviso)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
