@@ -20,8 +20,8 @@ P3: O relógio verifica os prazos de entrega dos itens dos usuários (RNG001);
 P4: O relógio gera uma lista dos itens em atraso (RNG002);  
 P5: O relógio relaciona os atrasos com seus respectivos usuários.  
 P6: O relógio calcula o valor da multa (RNG003);  
-P7: O relógio envia para cada usuário seus títulos em atraso e o valor da multa (Inclui UC002 - <Enviar email de aviso>).
-P8: O caso de uso se encerra.  
+P7: O relógio envia para cada usuário seus títulos em atraso e o valor da multa (Inclui UC002 - <Enviar email de aviso>).  
+P8: O caso de uso se encerra.    
 
 ## Fluxos Alternativos:  
 
