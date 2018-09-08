@@ -1,4 +1,4 @@
-# CdU002 - Especificação do Caso de Uso
+# CdU002 - Aplicar multa
 
 
 ### Histórico da Revisão
