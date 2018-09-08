@@ -7,8 +7,8 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Especificação Do Caso De Uso](./CdU001-AplicarMulta)
- - [CdU002 - Especificação Do Caso De Uso](./CdU002–EnviarEmailDeAviso)
+ - [CdU001 - Aplica Multa](./CdU001-AplicarMulta)
+ - [CdU002 - Enviar Email de Aviso](./CdU002–EnviarEmailDeAviso)
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
  - [CdT001 – Especificação Do Caso De Teste](./CdT001-NOME-FUNCIONALIDADE)
