@@ -19,11 +19,11 @@ Data|Versão|Descrição|Autor
 
 Em {O usuário busca e seleciona o item desejado};  
 P3.1: O usuário seleciona a busca de somente livros;  
-P3.2: O sistema retorna a relação somente dos livros disponíveis e apresenta campos de busca (RNG006);  
+P3.2: O sistema retorna a relação somente dos livros disponíveis e apresenta campos de busca ([RNG004](./regras_mensagens#rng004)) ;  
 P3.3: O usuário seleciona o livro que deseja reservar.  
 P3.4: O sistema redireciona o usuário para a página do livro escolhido.  
 P3.5: O usuário requisita a reserva do livro;  
-P3.6: O sistema imprime na tela uma mensagem referente a renovação do livro (MSG001);  
+P3.6: O sistema imprime na tela uma mensagem referente a renovação do livro ([MSG001](./regras_mensagens#msg001)) ;  
 P3.7:  O caso de uso retorna ao caso de uso base em {O usuário busca e seleciona o item desejado}.  
 
 
