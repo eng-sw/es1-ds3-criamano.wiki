@@ -14,12 +14,12 @@ Data|Versão|Descrição|Autor
  - *Primário*: Relogio  
   
 ## Fluxo Principal de Eventos:
-P1: O relógio inicia o processo de avaliação de multas.[RNG004](./regras_mensagens);  
+P1: O relógio inicia o processo de avaliação de multas. ([RNG004](./regras_mensagens#4-regras-de-negócio));  
 P2: O sistema realiza uma busca dos itens reservados e retorna a relação dos itens com suas respectivas datas de entrega;  
-P3: O sistema verifica os prazos de entrega dos itens dos usuários [RNG001](./regras_mensagens));  
-P4: O sistema gera uma lista dos itens em atraso [RNG002];  
+P3: O sistema verifica os prazos de entrega dos itens dos usuários ([RNG001](./regras_mensagens#1-regras-de-negócio));  
+P4: O sistema gera uma lista dos itens em atraso ([RNG002](./regras_mensagens#2-regras-de-negócio));  
 P5: O sistema relaciona os atrasos com seus respectivos usuários.  
-P6: O sistema calcula o valor da multa [RNG003](./regras_mensagens);  
+P6: O sistema calcula o valor da multa ([RNG003](./regras_mensagens#3-regras-de-negócio));  
 P7: O sistema envia para cada usuário seus títulos em atraso e o valor da multa (Inclui UC002 - Enviar email de aviso).  P8: O caso de uso se encerra.  
     
 
