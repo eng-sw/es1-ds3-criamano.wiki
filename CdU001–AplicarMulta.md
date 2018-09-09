@@ -14,14 +14,15 @@ Data|Versão|Descrição|Autor
  - *Primário*: Relogio  
   
 ## Fluxo Principal de Eventos:
-P1: O relógio realiza uma busca dos itens reservados;  
-P2: O sistema retorna a relação dos itens com as datas de entrega;  
-P3: O relógio verifica os prazos de entrega dos itens dos usuários (RNG001);  
-P4: O relógio gera uma lista dos itens em atraso (RNG002);  
-P5: O relógio relaciona os atrasos com seus respectivos usuários.  
-P6: O relógio calcula o valor da multa (RNG003);  
-P7: O relógio envia para cada usuário seus títulos em atraso e o valor da multa (Inclui UC002 - <Enviar email de aviso>).  
-P8: O caso de uso se encerra.    
+P1: O relógio inicia o processo de avaliação de multas.(RNG004);
+P2: O sistema realiza uma busca dos itens reservados e retorna a relação dos itens com suas respectivas datas de entrega;
+P3: O sistema verifica os prazos de entrega dos itens dos usuários (RNG001);
+P4: O sistema gera uma lista dos itens em atraso (RNG002);
+P5: O sistema relaciona os atrasos com seus respectivos usuários.
+P6: O sistema calcula o valor da multa (RNG003);
+P7: O sistema envia para cada usuário seus títulos em atraso e o valor da multa (Inclui UC002 - <Enviar email de aviso>).
+P8: O caso de uso se encerra.
+    
 
 ## Fluxos Alternativos:  
 
