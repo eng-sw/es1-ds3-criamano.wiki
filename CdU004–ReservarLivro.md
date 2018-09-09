@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="https://yuml.me/diagram/scruffy/usecase/[relogio]-(Aplicar%20Multa),(Aplicar%20Multa)%3E(Enviar%20email%20de%20Aviso)"/>
+<img src="https://yuml.me/diagram/scruffy/usecase/[usuario%20padrao]-(%3C%3Cabstract%3E%3E%20Reservar%20item), (Reservar%20livro)%5E(%3C%3Cabstract%3E%3E%20Reservar%20item)"/>
 
 **Resumo**: Aplicar multa   
 **Tipo**: Concreto   
