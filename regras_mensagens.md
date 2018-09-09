@@ -31,6 +31,6 @@ Existem campos de busca: Título, editora e data de lançamento. Também há esp
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 ### MSG001:  
-Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
+“A reserva expira em 7 dias, o livro deve ser entregue ou renovado até a data correspondente.”.
 ### MSG002:  
 Mensagem a ser apresentada...
