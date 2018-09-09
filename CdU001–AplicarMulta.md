@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[relogio]-(Aplicar multa)"/>
+<img src="http://yuml.me/ifdog/diagram/usecase/[relogio]-(Aplicar multa)>(enviar email de aviso)"/>
 
 **Resumo**: Aplicar multa   
 **Tipo**: Concreto   
