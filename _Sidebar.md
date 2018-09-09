@@ -11,7 +11,7 @@
  - [CdU001 - Aplicar multa](./CdU001–AplicarMulta)
  - [CdU002 - Enviar Email de Aviso](./CdU002–EnviarEmailDeAviso)
  - [CdU003 - Reservar Item](./CdU003–ReservarItem)
- - [CdU004 - Reservar Livro](./CdU003–ReservarLivro)
+ - [CdU004 - Reservar Livro](./CdU004–ReservarLivro)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
