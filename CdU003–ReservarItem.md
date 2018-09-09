@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 <img src="https://yuml.me/diagram/scruffy/usecase/[relogio]-(Aplicar%20Multa),(Aplicar%20Multa)%3E(Enviar%20email%20de%20Aviso)"/>
 
 **Resumo**: Reservar Item  
-**Tipo**: Concreto   
+**Tipo**: Abstrato
 **Atores**:    
  - *Primário*: Usuário padrão  
   
