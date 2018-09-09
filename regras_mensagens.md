@@ -18,8 +18,13 @@ Itens em atraso são itens do acervo que foram reservados e não foram entregues
 A multa é aplicada em um item. Ela é calculada com base nos dias de atraso de cada um dos itens. A cada dia que se passou do dia previsto para entrega a multa é incrementada em R$ 1,00. 
 
 ### RNG004
-Todo dia de semana às 00:00HS horário de Brasília, o relógio iniciará a verificação e aplicação de multas.
+Todo dia de semana às 09:00HS horário de Brasília, o relógio iniciará a verificação e aplicação de multas.
 
+
+### RNG005 
+Um item disponível é aquele que não está reservado por outro usuário. 
+### RNG006 
+Existem campos de busca: Título, editora e data de lançamento. Também há específicos para livros e revistas. Os específicos de livros são: ISBN, autor e gênero. Os de revistas são: Matéria destaque.
 ***
 
 ## 2. Mensagens do Sistema  
