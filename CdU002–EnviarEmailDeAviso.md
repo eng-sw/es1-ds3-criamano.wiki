@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
+<img src="https://yuml.me/diagram/scruffy/usecase/[relogio]-(Aplicar%20Multa),(Aplicar%20Multa)%3E(Enviar%20email%20de%20Aviso)"/>
 
 **Resumo**: Enviar Email de Aviso   
 **Tipo**: Concreto   
