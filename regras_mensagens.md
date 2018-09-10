@@ -26,11 +26,38 @@ Um item disponível é aquele que não está reservado por outro usuário.
 ### RNG006 
 Existem campos de busca: Título, editora e data de lançamento. Também há específicos para livros e revistas. Os específicos de livros são: ISBN, autor e gênero. Os de revistas são: Matéria destaque.
 ***
+### RNG007
+O email enviado pelo sistema para o usuario padrão que possui itens em atraso contém saudação, o nome do usuário padrão, uma lista dos itens em atraso do usuário(RNG002(./regras_mensagens)) com o valor da multa individual de cada um e o saldo total das multas dos itens em atraso do usuário padrão. O email será enviado através do servidor de email Gmail(RNF011(./ReqNaoFuncionais). O texto do email será no formato RTF(Rich Text Format).
 
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 ### MSG001:  
 “A reserva expira em 7 dias, o livro deve ser entregue ou renovado até a data correspondente.”.
-### MSG002:  
-Mensagem a ser apresentada...
+### MSG002:    
+“Prezado,  
+O sitema meLivra informa que os itens a seguir constam atrasados no sistema:  
+Nome do item1     R$ XX,XX  
+Nome do item2     R$ XX,XX  
+Nome do item3     R$ XX,XX  
+.  
+.   
+.  
+Nome do itemN     R$ XX,XX  
+Valor Total:  R$ XX,XX  
+Favor devolver os itens supracitados e quitar o débito.  
+  
+Atenciosamente,   
+Equipe meLivra  
+  
+### MSG003:  
+“Erro em Relógio ao iniciar o processo de avaliação de multas.”  
+### MSG004:  
+“Erro em Relógio ao acessar o sistema de e-mails.”  
+### MSG005:  
+“Erro, não tivemos êxito em notificá-lo via e-mail. Por favor verificar o mesmo.”  
+### MSG006:  
+“Erro, não foi possível fazer a busca por itens disponíveis, tente mais tarde.”  
+### MSG007:  
+“Erro, não foi possível fazer a busca pelos livros disponíveis, tente mais tarde.”:  
+
