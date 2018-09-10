@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autor
   
 ## Fluxo Principal de Eventos:  
 P1: O usuário acessa o sistema e escolhe a opção de reserva de itens;  
-P2: O sistema realiza uma busca e retorna uma lista dos itens disponíveis; ([RNG005](./regras_mensagens#rng004))  
+P2: O sistema realiza uma busca e retorna duas lista, uma de livros disponíveis e outra de revistas disponíveis; ([RNG005](./regras_mensagens#rng005))  
 P3: {O usuário busca e seleciona o item desejado};  
 P4: O sistema efetua o registro da reserva;  
 P5: O caso de uso se encerra;    
