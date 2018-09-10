@@ -20,7 +20,7 @@ P3: O sistema verifica os prazos de entrega dos itens dos usuários ([RNG001](./
 P4: O sistema gera uma lista dos itens em atraso ([RNG002](./regras_mensagens#rng002));  
 P5: O sistema relaciona os atrasos com seus respectivos usuários;  
 P6: O sistema calcula o valor da multa ([RNG003](./regras_mensagens#rng003));  
-P7: O sistema envia para cada usuário seus títulos em atraso e o valor da multa (Inclui ([CdU002](./CdU002–EnviarEmailDeAviso)) - Enviar email de aviso).  
+P7: O sistema envia para cada usuário seus títulos em atraso e o valor da multa (Inclui ([CdU002](./CdU002–EnviarEmailDeAviso)) - Enviar email de aviso) ([RNG007](./regras_mensagens#rng007)).  
 P8: O caso de uso se encerra.  
     
 
