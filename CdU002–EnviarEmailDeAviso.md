@@ -21,24 +21,18 @@ P3: O caso de uso se encerra;
 ## Fluxos Alternativos:  
 
 <a name="a1"/>    
-
-### A1. Titulo do fluxo
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.   
-A1.3. Passo do fluxo alternativo.  
-
-<a name="a2"/>
-
-### A2. Título do fluxo.
-A2.1. Passo do fluxo alternativo.  
-A2.2. Passo do fluxo alternativo.  
-A2.3. Passo do fluxo alternativo.  
+ 
 
 ## Fluxos de Exceção:  
 
 <a name="e1"/>
 
-### E1. Título do fluxo.  
-E1.1. Passo do fluxo.  
-E1.2. Passo do fluxo.  
-E1.3. Passo do fluxo.  
+### E1: Sistema de Emails indisponível.  
+E1.1: Em P1, ao tentar acessar o Sistema de Emails o mesmo se encontra indisponível;  
+E1.2: O sistema imprime uma mensagem de erro para o adm; ([MSG004](./regras_mensagens#msg004))  
+E1.3: O caso de uso se encerra.  
+
+### E2: O Sistema de Emails retornou o email enviado.  
+E2.1: Após P2, ao enviar o email para o usuario, o Sistema de Emails retorna o email enviado pelo sistema;  
+E2.1: O sistema envia uma mensagem de notificação para o usuário padrão verificando o email cadastrado; ([MSG005](./regras_mensagens#msg005))  
+E2.2: O caso de uso se encerra.  
