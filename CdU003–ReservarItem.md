@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 <img src="https://yuml.me/diagram/scruffy/usecase/[usuario%20padrao]-(%3C%3Cabstract%3E%3E%20Reservar%20item)"/>
 
 **Resumo**: Reservar Item  
-**Tipo**: Abstrato
+**Tipo**: Abstrato  
 **Atores**:    
  - *Primário*: Usuário padrão  
   
