@@ -31,17 +31,17 @@ P7:  O caso de uso retorna ao caso de uso base em {O usuário busca e seleciona 
 
 <a name="a1"/>    
 
-### A1. Usuário solicita busca por Autor
-A1.1: Após P2, o usuário preenche o campo de busca por autor e solicita a busca; 
-A1.2: O sistema retorna uma lista de itens disponíveis do respectivo autor;
-A1.3: Retorna para P3.
+### A1. Usuário solicita busca por Autor  
+A1.1: Após P2, o usuário preenche o campo de busca por autor e solicita a busca;  
+A1.2: O sistema retorna uma lista de itens disponíveis do respectivo autor;  
+A1.3: Retorna para P3.  
 
  
 ## Fluxos de Exceção:  
 
-<a name="e1"/>
+<a name="e1"/>  
 
-### E1. O sistema não consegue realizar a busca dos itens disponíveis  
+### E1. O sistema não consegue realizar a busca dos itens disponíveis   
 E1.1: Em P3.2, o sistema não consegue acessar o banco de dados;  
 E1.2: O sistema imprime uma mensagem de erro para o usuário;([MSG007](./regras_mensagens#msg007))  
 E1.3: O sistema redireciona o usuário para a tela home;  
