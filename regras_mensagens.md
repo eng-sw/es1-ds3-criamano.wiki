@@ -25,9 +25,9 @@ Todo dia de semana às 09:00HS horário de Brasília, o relógio iniciará a ver
 Um item disponível é aquele que não está reservado por outro usuário. 
 ### RNG006 
 Existem campos de busca: Título, editora e data de lançamento. Também há específicos para livros e revistas. Os específicos de livros são: ISBN, autor e gênero. Os de revistas são: Matéria destaque.
-***
+
 ### RNG007
-O email enviado pelo sistema para o usuario padrão que possui itens em atraso contém saudação, o nome do usuário padrão, uma lista dos itens em atraso do usuário(RNG002(./regras_mensagens)) com o valor da multa individual de cada um e o saldo total das multas dos itens em atraso do usuário padrão. O email será enviado através do servidor de email Gmail(RNF011(./ReqNaoFuncionais). O texto do email será no formato RTF(Rich Text Format).
+O email enviado pelo sistema para o usuario padrão que possui itens em atraso contém saudação, o nome do usuário padrão, uma lista dos itens em atraso do usuário([RNG002](./regras_mensagens#rng002)) com o valor da multa individual de cada um e o saldo total das multas dos itens em atraso do usuário padrão. O email será enviado através do servidor de email Gmail([RNF011](./ReqNaoFuncionais)). O texto do email será no formato RTF(Rich Text Format).
 
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
