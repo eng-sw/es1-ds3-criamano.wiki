@@ -38,7 +38,7 @@ Data|Versão|Descrição|Autor
 
 ## Interfaces com Sistemas Externos
 <sub> _Defina aqui se existem sistemas externos no qual o sistema em desenvolvimento deve se comunicar. Inclua as restrições entre estes sistemas como o formato em que os dados serão transportados de um para outro, a definição do protocolo de comunicação, etc. Defina aqui a interface que cada sistema irá fornecer (formato de dados)._ </sub>  
-* RNF011. O sistema deverá conectar-se com o Gmail para contatar os usuários em informações como: notificações de multas e atualizações do sistema.
+* RNF011. O sistema deverá conectar-se com o Gmail para contatar os usuários em informações como: notificações de multas, de prazos e referentes às atualizações do sistema.
 
 ## Interfaces de Hardware
 <sub> _Defina aqui se existe alguma interface de hardware necessária para o sistema, incluindo a estrutura lógica local, endereços físicos, comportamento esperado, etc._ </sub>  
