@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="https://yuml.me/diagram/scruffy/usecase/(Reservar%20Livro)%5E(%3C%3Cabstract%3E%3Ereservar%20item),[usuario%20padrao]-(%3C%3Cabstract%3E%3Ereservar%20item)"/>
+<img src="https://yuml.me/diagram/scruffy/usecase/(Reservar%20Livro)%5E(%3C%3Cabstract%3E%3Ereservar%20item),(Reservar%20Revista)%5E(%3C%3Cabstract%3E%3Ereservar%20item),[usuario%20padrao]-(%3C%3Cabstract%3E%3Ereservar%20item)"/>
 
 **Resumo**: Reservar Item  
 **Tipo**: Abstrato  
