@@ -6,42 +6,37 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="https://yuml.me/diagram/scruffy/usecase/[usuario%20padrao]-(%3C%3Cabstract%3E%3E%20Reservar%20item)"/>
+<img src="https://yuml.me/diagram/scruffy/usecase/(Reservar%20Livro)%5E(%3C%3Cabstract%3E%3Ereservar%20item),[usuario%20padrao]-(%3C%3Cabstract%3E%3Ereservar%20item)"/>
 
 **Resumo**: Reservar Item  
 **Tipo**: Abstrato  
 **Atores**:    
  - *Primário*: Usuário padrão  
   
-## Fluxo Principal de Eventos:
+## Fluxo Principal de Eventos:  
 P1: O usuária acessa o sistema e escolhe a opção de reserva de itens;  
-P2: O sistema realiza uma busca e retorna uma lista dos itens disponíveis ([RNG005](./regras_mensagens#rng004)) ;  
+P2: O sistema realiza uma busca e retorna uma lista dos itens disponíveis; ([RNG005](./regras_mensagens#rng004))  
 P3: {O usuário busca e seleciona o item desejado};  
 P4: O sistema efetua o registro da reserva;  
-P5: O caso de uso se encerra;  
+P5: O caso de uso se encerra;    
 
 
 ## Fluxos Alternativos:  
 
 <a name="a1"/>    
 
-### A1. Titulo do fluxo
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.   
-A1.3. Passo do fluxo alternativo.  
-
-<a name="a2"/>
-
-### A2. Título do fluxo.
-A2.1. Passo do fluxo alternativo.  
-A2.2. Passo do fluxo alternativo.  
-A2.3. Passo do fluxo alternativo.  
-
+### A1. Usuário seleciona a opção de voltar.  
+A1.1: A qualquer momento entre [P1](./CdU003–ReservarItem#fluxo-principal-de-eventos) e [P3](./CdU003–ReservarItem#fluxo-principal-de-eventos), o usuário seleciona a opção de voltar;  
+A1.2: O sistema cancela o processo de reserva;  
+A1.3: O sistema redireciona o usuário para a página anterior;  
+A1.4: O caso de uso se encerra.  
+  
 ## Fluxos de Exceção:  
 
 <a name="e1"/>
 
-### E1. Título do fluxo.  
-E1.1. Passo do fluxo.  
-E1.2. Passo do fluxo.  
-E1.3. Passo do fluxo.  
+### E1. O sistema não consegue realizar a busca dos itens disponíveis.  
+E1.1: Em P2, o sistema não consegue acessar o banco de dados;  
+E1.2: O sistema imprime uma mensagem de erro para o usuário;([MSG006](./regras_mensagens#msg006))  
+E1.3: O sistema redireciona o usuário para a tela home;  
+E1.4: O caso de uso se encerra.  
