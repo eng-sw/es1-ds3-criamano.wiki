@@ -16,9 +16,10 @@ Data|Versão|Descrição|Autor
 ## Fluxo Principal de Eventos:  
 P1: O usuário acessa o sistema e escolhe a opção de reserva de itens;  
 P2: O sistema realiza uma busca e retorna duas lista, uma de livros disponíveis e outra de revistas disponíveis; ([RNG005](./regras_mensagens#rng005))  
-P3: {O usuário busca e seleciona o item desejado};  
-P4: O sistema efetua o registro da reserva;  
-P5: O caso de uso se encerra;    
+P3: O sitema apresenta os campos de busca ([RNG006](./regras_mensagens)).
+P4: {O usuário busca e seleciona o item desejado};  
+P5: O sistema efetua o registro da reserva;  
+P6: O caso de uso se encerra;    
 
 
 ## Fluxos Alternativos:  
@@ -26,7 +27,7 @@ P5: O caso de uso se encerra;
 <a name="a1"/>    
 
 ### A1. Usuário seleciona a opção de voltar do navegador.  
-A1.1: A qualquer momento entre [P1](./CdU003–ReservarItem#fluxo-principal-de-eventos) e [P3](./CdU003–ReservarItem#fluxo-principal-de-eventos), o usuário seleciona a opção de voltar do navegador;  
+A1.1: A qualquer momento entre [P1](./CdU003–ReservarItem#fluxo-principal-de-eventos) e [P4](./CdU003–ReservarItem#fluxo-principal-de-eventos), o usuário seleciona a opção de voltar do navegador;  
 A1.2: O sistema cancela o processo de reserva;  
 A1.3: O sistema redireciona o usuário para a página anterior;  
 A1.4: O caso de uso se encerra.  
