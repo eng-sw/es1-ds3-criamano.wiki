@@ -7,12 +7,15 @@ Data|Versão|Descrição|Autor
 |1.0||
 
 <img src="https://yuml.me/diagram/scruffy/usecase/[usuario%20padrao]-(%3C%3Cabstract%3E%3E%20Reservar%20item), (Reservar%20livro)%5E(%3C%3Cabstract%3E%3E%20Reservar%20item)"/>
-
+<img src="https://image.ibb.co/kaeOZp/image.png"/>  
+  
 **Resumo**: Aplicar multa   
 **Tipo**: Concreto   
 **Atores**:    
  - *Primário*: Usuário Padrão  
-**Relacionamentos com outros casos de uso**:  Especializa <UC003 – ReservarItem>, para <O usuário busca e seleciona o item desejado>.  
+**Relacionamentos com outros casos de uso**:  Especializa <UC003 – ReservarItem>, para <O usuário busca e seleciona o item desejado>.    
+
+Link do protótipo: https://app.moqups.com/gabipastel2000@gmail.com/nlcg7Rjzfi/view/page/a452b7b97 .
 
   
 ## Fluxo Principal de Eventos:  
