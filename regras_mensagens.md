@@ -61,5 +61,5 @@ Equipe meLivra
 ### MSG007:  
 “Erro, não foi possível efetuar a reserva, tente mais tarde.”  
 ### MSG008
-"Não há nenhum livro em atraso"
+"Não há livros em atraso."
 
