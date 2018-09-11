@@ -60,4 +60,6 @@ Equipe meLivra
 “Erro, não foi possível fazer a busca por itens disponíveis, tente mais tarde.”  
 ### MSG007:  
 “Erro, não foi possível efetuar a reserva, tente mais tarde.”  
+### MSG008
+"Não há nenhum livro em atraso"
 
