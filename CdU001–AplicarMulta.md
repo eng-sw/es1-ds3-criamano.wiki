@@ -30,7 +30,8 @@ P8: O caso de uso se encerra.
 
 ### A1.  Não encontra item em atraso
 A1.1. Após [P3](./CdU001–AplicarMulta#fluxo-principal-de-eventos), sistema não encontra nenhum item em atraso ([RNG002](./regras_mensagens#rng002));  
-A1.2: O caso de uso se encerra.   
+A1.2: O sistema imprime uma mensagem na tela. ([MSG008](./regras_mensagens#msg008))  
+A1.3: O caso de uso se encerra.   
 
 ## Fluxos de Exceção:  
 
