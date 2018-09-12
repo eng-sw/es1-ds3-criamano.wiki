@@ -40,6 +40,5 @@ A1.3: Retorna para P3.
 ### E1. O sistema não consegue realizar a busca dos itens disponíveis   
 E1.1: Em P3.2, o sistema não consegue acessar o banco de dados;  
 E1.2: O sistema imprime uma mensagem de erro para o usuário;([MSG007](./regras_mensagens#msg007))  
-E1.3: O sistema redireciona o usuário para a tela home;  
-E1.4: O caso de uso se encerra.  
+E1.3: O caso de uso se encerra.  
  
