@@ -7,7 +7,6 @@ Data|Versão|Descrição|Autor
 |1.0||
 
 <img src="https://yuml.me/diagram/scruffy/usecase/(Reservar%20Livro)%5E(%3C%3Cabstract%3E%3Ereservar%20item),(Reservar%20Revista)%5E(%3C%3Cabstract%3E%3Ereservar%20item),[usuario%20padrao]-(%3C%3Cabstract%3E%3Ereservar%20item)"/>
-<img src= "https://image.ibb.co/ghPCS9/image.png"/>
 
 **Resumo**: Reservar Item  
 **Tipo**: Abstrato  
@@ -17,7 +16,7 @@ Data|Versão|Descrição|Autor
 Link do protótipo: https://app.moqups.com/gabipastel2000@gmail.com/nlcg7Rjzfi/view/page/a452b7b97 .
   
 ## Fluxo Principal de Eventos:  
-P1: O usuário acessa o sistema e escolhe a opção de reserva de itens;  
+P1: O usuário acessa o sistema e escolhe a opção de reserva de itens([IV001](./blob/master/docs/prototipos/IV001.png));  
 P2: O sistema realiza uma busca e retorna duas lista, uma de livros disponíveis e outra de revistas disponíveis; ([RNG005](./regras_mensagens#rng005))  
 P3: O sitema apresenta os campos de busca ([RNG006](./regras_mensagens)).  
 P4: {O usuário busca e seleciona o item desejado};  
