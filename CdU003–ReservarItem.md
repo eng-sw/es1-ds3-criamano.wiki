@@ -12,8 +12,6 @@ Data|Versão|Descrição|Autor
 **Tipo**: Abstrato  
 **Atores**:    
  - *Primário*: Usuário padrão  
-
-Link do protótipo: https://app.moqups.com/gabipastel2000@gmail.com/nlcg7Rjzfi/view/page/a452b7b97 .
   
 ## Fluxo Principal de Eventos:  
 P1: O usuário acessa o sistema e escolhe a opção de reserva de itens([IV001](https://github.com/eng-sw/es1-ds3-criamano/blob/master/docs/prototipos/IV001.png));  
