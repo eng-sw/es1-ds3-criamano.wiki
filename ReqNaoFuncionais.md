@@ -47,7 +47,7 @@ Data|Versão|Descrição|Autor
 
 ## Interfaces de Comunicação
 <sub> _Descreva aqui qualquer interface de comunicação com outros sistemas como LAN (Local Area Network), dispositivos de serviços remotos, etc._ </sub>  
-* RNF00X. Descrição do requisito X.
+* RNF019. O usuário deverá conectar-se ao servidor por meio de um navegador de internet.
 
 ## Licenciamento
 <sub> _Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir._ </sub>  
