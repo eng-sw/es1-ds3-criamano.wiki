@@ -16,7 +16,7 @@ Data|Versão|Descrição|Autor
 Link do protótipo: https://app.moqups.com/gabipastel2000@gmail.com/nlcg7Rjzfi/view/page/a452b7b97 .
   
 ## Fluxo Principal de Eventos:  
-P1: O usuário acessa o sistema e escolhe a opção de reserva de itens([IV001](./prototipos/IV001.png));  
+P1: O usuário acessa o sistema e escolhe a opção de reserva de itens([IV001](https://github.com/eng-sw/es1-ds3-criamano/blob/master/docs/prototipos/IV001.png));  
 P2: O sistema realiza uma busca e retorna duas lista, uma de livros disponíveis e outra de revistas disponíveis; ([RNG005](./regras_mensagens#rng005))  
 P3: O sitema apresenta os campos de busca ([RNG006](./regras_mensagens)).  
 P4: {O usuário busca e seleciona o item desejado};  
