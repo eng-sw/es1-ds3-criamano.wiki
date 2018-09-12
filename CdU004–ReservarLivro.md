@@ -7,21 +7,17 @@ Data|Versão|Descrição|Autor
 |1.0||
 
 <img src="https://yuml.me/diagram/scruffy/usecase/[usuario%20padrao]-(%3C%3Cabstract%3E%3E%20Reservar%20item), (Reservar%20livro)%5E(%3C%3Cabstract%3E%3E%20Reservar%20item)"/>
-<img src="https://image.ibb.co/kaeOZp/image.png"/>  
   
 **Resumo**: Aplicar multa   
 **Tipo**: Concreto   
 **Atores**:    
  - *Primário*: Usuário Padrão  
 **Relacionamentos com outros casos de uso**:  Especializa <UC003 – ReservarItem>, para <O usuário busca e seleciona o item desejado>.    
-
-Link do protótipo: https://app.moqups.com/gabipastel2000@gmail.com/nlcg7Rjzfi/view/page/a452b7b97 .
-
   
 ## Fluxo Principal de Eventos:  
 
 Em {O usuário busca e seleciona o item desejado};   
-P1: O usuário seleciona o livro que deseja reservar.  
+P1: O usuário seleciona o livro que deseja reservar.([IV001](https://github.com/eng-sw/es1-ds3-criamano/blob/master/docs/prototipos/IV001.png));  
 P2: O usuário requisita a reserva do livro;  
 P3: O sistema imprime na tela uma mensagem referente a renovação do livro ([MSG001](./regras_mensagens));  
 P4: O caso de uso retorna ao caso de uso base em {O usuário busca e seleciona o item desejado}.  
